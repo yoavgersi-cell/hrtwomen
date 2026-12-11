@@ -79,6 +79,7 @@ export default async function HowWeRankPage() {
       "Our full methodology for ranking and reviewing online menopause and HRT providers: the factors we score, where our data comes from, how we verify accuracy, and how we pick winners.",
     url: CANONICAL,
     ...pageReviewSchema("/how-we-rank"),
+    author: { "@type": "Organization", name: "HRT Women Editorial Team", url: "https://www.hrtwomen.com/about" },
     publisher: { "@type": "Organization", name: "hrtwomen.com", url: "https://www.hrtwomen.com" },
   };
 
